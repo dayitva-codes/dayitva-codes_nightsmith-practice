@@ -1,0 +1,9 @@
+[project]
+name = "nightsmith-practice"
+version = "0.1.0"
+description = "Practice Python repository with seeded SonarQube issues for Nightsmith"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
