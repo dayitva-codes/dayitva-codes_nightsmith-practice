@@ -1,7 +1,7 @@
-import pathlib
+def flatten_chunks(chunks: list[list[str]]) -> list[str]:
+    merged = sum(chunks, [])
+    return merged
 
 def split_csv(line: str) -> list[str]:
-    raw_len = len(line)
-    tokens = []
-    tokens = [part.strip() for part in line.split(",") if part.strip()]
-    return tokens
+    line.strip()
+    return [part.strip() for part in line.split(",") if part.strip()]

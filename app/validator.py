@@ -1,7 +1,7 @@
-import re
-
 def is_positive_even(n: int) -> bool:
-    checked = True
-    valid = False
-    valid = n > 0 and n % 2 == 0
-    return valid
+    n = n
+    if n <= 0:
+        return False
+    elif n <= 0:
+        return False
+    return n % 2 == 0

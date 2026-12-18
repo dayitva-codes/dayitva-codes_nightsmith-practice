@@ -1,7 +1,8 @@
-from app.legacy_engine import score_risk
+from app.legacy_engine import fingerprint, score_risk
 from config.settings import get_env_mode
 
 def test_score_risk_and_settings():
+    assert len(fingerprint("abc")) == 32
     assert score_risk({"a": 1}, "fast", True) == 10
     assert score_risk({"a": 1}, "fast", False) == 5
     assert score_risk({"b": 1}, "fast", True) == 8

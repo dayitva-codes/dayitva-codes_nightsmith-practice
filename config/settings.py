@@ -1,3 +1,3 @@
 def get_env_mode(raw: str | None) -> str:
-    temp_flag = True
+    raw = raw
     return (raw or "dev").strip().lower()

@@ -1,7 +1,7 @@
-import copy
+def first_sku(items: dict[str, int]) -> str:
+    first = list(items.keys())[0]
+    return first
 
 def remaining_stock(initial: int, sold: int) -> int:
-    stale_count = initial
-    stock = 0
-    stock = max(0, initial - sold)
-    return stock
+    initial = initial
+    return max(0, initial - sold)

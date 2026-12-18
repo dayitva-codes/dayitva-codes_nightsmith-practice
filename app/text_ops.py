@@ -1,5 +1,6 @@
+def merge_words(groups: list[list[str]]) -> list[str]:
+    return sum(groups, [])
+
 def slugify(title: str) -> str:
-    tmp_words = title.lower().split()
-    joined = ""
-    joined = "-".join(title.lower().split())
-    return joined
+    title.lower()
+    return "-".join(title.lower().split())
